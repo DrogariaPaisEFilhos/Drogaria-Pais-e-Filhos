@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drogaria Pais e Filhos – Hidrolândia, GO</title>
+  <meta name="description" content="Drogaria Pais e Filhos em Hidrolândia, Goiás. Medicamentos, perfumaria e produtos de saúde. Atendimento personalizado para toda a família.">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; color: #333; background: #fff; }
+
+    header {
+      background: #1a6b3c;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 { font-size: 28px; margin-bottom: 4px; }
+    header p { font-size: 15px; opacity: 0.9; }
+
+    nav {
+      background: #145c32;
+      display: flex;
+      justify-content: center;
+      gap: 32px;
+      padding: 12px;
+    }
+    nav a { color: white; text-decoration: none; font-size: 14px; }
+    nav a:hover { text-decoration: underline; }
+
+    .hero {
+      background: linear-gradient(135deg, #e8f5ee, #d0ead9);
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .hero h2 { font-size: 26px; color: #1a6b3c; margin-bottom: 12px; }
+    .hero p { font-size: 16px; color: #555; max-width: 600px; margin: 0 auto 24px; }
+    .hero a {
+      background: #1a6b3c;
+      color: white;
+      padding: 14px 32px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 15px;
+      display: inline-block;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      padding: 48px 20px;
+      background: #f9f9f9;
+    }
+    .card {
+      background: white;
+      border: 1px solid #e0e0e0;
+      border-radius: 10px;
+      padding: 28px 24px;
+      width: 220px;
+      text-align: center;
+    }
+    .card .icon { font-size: 36px; margin-bottom: 12px; }
+    .card h3 { font-size: 16px; color: #1a6b3c; margin-bottom: 8px; }
+    .card p { font-size: 13px; color: #666; line-height: 1.5; }
+
+    .info {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 48px 20px;
+      text-align: center;
+    }
+    .info h2 { font-size: 22px; color: #1a6b3c; margin-bottom: 24px; }
+    .info-grid { display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; }
+    .info-item { flex: 1; min-width: 200px; }
+    .info-item h4 { font-size: 14px; color: #888; margin-bottom: 6px; }
+    .info-item p { font-size: 15px; color: #333; line-height: 1.6; }
+
+    .horario {
+      background: #1a6b3c;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .horario h2 { font-size: 20px; margin-bottom: 16px; }
+    .horario p { font-size: 15px; opacity: 0.9; line-height: 2; }
+
+    footer {
+      background: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 20px;
+      font-size: 13px;
+    }
+
+    @media (max-width: 500px) {
+      header h1 { font-size: 22px; }
+      .hero h2 { font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🟢 Drogaria Pais e Filhos</h1>
+  <p>Saúde e bem-estar para toda a família em Hidrolândia, GO</p>
+</header>
+
+<nav>
+  <a href="#produtos">Produtos</a>
+  <a href="#sobre">Sobre nós</a>
+  <a href="#contato">Contato</a>
+</nav>
+
+<section class="hero">
+  <h2>Sua saúde em boas mãos</h2>
+  <p>Medicamentos, perfumaria, higiene pessoal e muito mais. Atendimento humanizado e preços acessíveis para você e sua família.</p>
+  <a href="https://wa.me/5562981784757">📲 Fale conosco no WhatsApp</a>
+</section>
+
+<section class="cards" id="produtos">
+  <div class="card">
+    <div class="icon">💊</div>
+    <h3>Medicamentos</h3>
+    <p>Genéricos, similares e de referência com os melhores preços da região.</p>
+  </div>
+  <div class="card">
+    <div class="icon">🧴</div>
+    <h3>Perfumaria</h3>
+    <p>Cosméticos, cremes, shampoos e produtos de higiene das melhores marcas.</p>
+  </div>
+  <div class="card">
+    <div class="icon">👶</div>
+    <h3>Produtos infantis</h3>
+    <p>Fraldas, pomadas, vitaminas e tudo que o seu bebê precisa.</p>
+  </div>
+  <div class="card">
+    <div class="icon">💉</div>
+    <h3>Manipulados</h3>
+    <p>Fórmulas personalizadas com qualidade e segurança garantidas.</p>
+  </div>
+</section>
+
+<section class="info" id="sobre">
+  <h2>Informações da empresa</h2>
+  <div class="info-grid">
+    <div class="info-item">
+      <h4>Razão social</h4>
+      <p>Drogaria Pais e Filhos</p>
+    </div>
+    <div class="info-item">
+      <h4>Endereço</h4>
+      <p>Avenida Goiânia, quadra 02, lote 01<br>Bairro Nazaré – Hidrolândia, GO<br>CEP 75340-480</p>
+    </div>
+    <div class="info-item">
+      <h4>Telefone</h4>
+      <p>(62) 98178-4757<br>(62) 3553-1561</p>
+    </div>
+    <div class="info-item" id="contato">
+      <h4>Instagram</h4>
+      <p>@drogariapaisefilhoshidrolandia</p>
+    </div>
+  </div>
+</section>
+
+<section class="horario">
+  <h2>Horário de funcionamento</h2>
+  <p>
+    Segunda a sábado: 07h às 21h20<br>
+    Domingo e feriados: 07h às 13h
+  </p>
+</section>
+
+<footer>
+  <p>&copy; 2026 Drogaria Pais e Filhos – Hidrolândia, GO | CNPJ cadastrado na Anvisa</p>
+</footer>
+
+</body>
+</html>
